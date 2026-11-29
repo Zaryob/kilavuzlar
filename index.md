@@ -2,6 +2,7 @@
 translation_key: guide-README
 lang: tr
 title: "Kılavuzlar"
+scope: "C++, Docker, Linux, Emacs, Vim ve sanallaştırma üzerine kaynaklarıyla doğrulanmış Türkçe çalışma kılavuzları; arşivde eski Linux ve OpenCV notları."
 permalink: /
 nav_order: 1
 redirect_from:

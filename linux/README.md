@@ -2,6 +2,7 @@
 translation_key: guide-linux-README
 lang: tr
 title: "Linux"
+scope: "Linux kılavuzları: LVM büyütme, perf ile CPU darboğazı analizi, Jetson Orin Nano üzerinde OpenClaw ve Ubuntu çekirdek yapılandırmaları."
 permalink: /linux/
 nav_order: 4
 redirect_from:

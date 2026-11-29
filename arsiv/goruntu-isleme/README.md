@@ -2,6 +2,7 @@
 translation_key: guide-arsiv-goruntu-isleme-README
 lang: tr
 title: "Görüntü işleme arşivi"
+scope: "Görüntü işleme arşivi: OpenCV kaynak kodundan kurulum, Caffe kurulumu ve Caffe ile model oluşturma üzerine sürüme bağlı eski notlar."
 permalink: /arsiv/goruntu-isleme/
 redirect_from:
   - /opencv/

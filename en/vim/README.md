@@ -1,5 +1,6 @@
 ---
 title: Vim
+scope: "Vim guides: a compact key-combination reference for basic editing in a plugin-free Vim installation."
 permalink: /en/vim/
 nav_order: 3
 lang: en

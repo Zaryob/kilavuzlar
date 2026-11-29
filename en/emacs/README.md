@@ -1,5 +1,6 @@
 ---
 title: Emacs
+scope: "Emacs guides: LSP-based modern C++ development with Eglot, project.el, compile and dape, and debugging with LLDB."
 permalink: /en/emacs/
 nav_order: 6
 lang: en

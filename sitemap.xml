@@ -3,37 +3,36 @@ layout: null
 permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
+{% comment %}
+Every guide and section page once, at its canonical URL. lastmod is the
+guide's reviewed date; a section or landing page takes the newest reviewed
+date below it. The language links match _includes/console-alternates.html.
+{% endcomment %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>{{ '/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>{{ '/en/' | absolute_url }}</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="tr" href="{{ '/' | absolute_url }}" />
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-{% assign skip_urls = '/, /en/, /404.html, /search.json, /sitemap.xml' | split: ', ' %}
+{% assign reviewed_pages = site.pages | where_exp: 'p', 'p.reviewed' %}
 {% for page in site.pages %}
-{% if page.url and page.title and page.title != 'empty' and page.translation_key != 'guide-404' %}
-{% unless skip_urls contains page.url %}
+{% if page.url and page.title and page.title != 'empty' and page.translation_key != 'guide-404' and page.sitemap != false %}
+{% unless page.url == '/search.json' or page.url == '/sitemap.xml' %}
   <url>
     <loc>{{ page.url | absolute_url }}</loc>
-    <changefreq>{% if page.status == 'arsiv' %}yearly{% else %}monthly{% endif %}</changefreq>
-    <priority>{% if page.status == 'arsiv' %}0.5{% else %}0.8{% endif %}</priority>
+{% if page.reviewed %}
+    <lastmod>{{ page.reviewed | date: '%Y-%m-%d' }}</lastmod>
+{% else %}
+{% assign section_url = page.url %}
+{% assign below = reviewed_pages | where_exp: 'p', 'p.url contains section_url' | where_exp: 'p', 'p.lang == page.lang' | sort: 'reviewed' | last %}
+{% if below %}    <lastmod>{{ below.reviewed | date: '%Y-%m-%d' }}</lastmod>
+{% endif %}
+{% endif %}
 {% if page.translation_key %}
+{% assign default_alternate = page.url %}
 {% assign page_alternates = site.pages | where: "translation_key", page.translation_key %}
 {% for alt in page_alternates %}
-{% if alt.url and alt.title %}
-    <xhtml:link rel="alternate" hreflang="{{ alt.lang | default: 'tr' }}" href="{{ alt.url | absolute_url }}" />
-{% endif %}
+{% assign alt_language = alt.lang | default: 'tr' | split: '-' | first %}
+{% if alt_language == 'tr' %}{% assign default_alternate = alt.url %}{% endif %}
+    <xhtml:link rel="alternate" hreflang="{{ alt_language }}" href="{{ alt.url | absolute_url }}" />
 {% endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ default_alternate | absolute_url }}" />
 {% endif %}
   </url>
 {% endunless %}

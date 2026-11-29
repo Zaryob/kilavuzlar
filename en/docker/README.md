@@ -1,5 +1,6 @@
 ---
 title: Docker
+scope: "Docker guides: multi-architecture images with Buildx, static C++ on scratch, GUI apps, multi-stage C++ builds and USB device access."
 permalink: /en/docker/
 nav_order: 2
 lang: en

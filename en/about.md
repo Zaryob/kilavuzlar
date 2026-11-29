@@ -1,5 +1,6 @@
 ---
 title: About
+scope: "About the Guides site: its purpose, how guides and the archive are organised, the Jekyll setup and the CC BY-SA 4.0 licence."
 permalink: /en/about/
 nav_order: 5
 lang: en

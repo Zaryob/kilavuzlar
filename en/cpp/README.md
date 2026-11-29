@@ -1,5 +1,6 @@
 ---
 title: C++
+scope: "C++ guides: portable CMake projects, dependencies with vcpkg, migrating from GCC to Clang and real-time profiling with Tracy."
 permalink: /en/cpp/
 nav_order: 5
 lang: en

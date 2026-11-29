@@ -1,5 +1,6 @@
 ---
 title: Virtualisation
+scope: "Virtualisation guides: ARM64 Linux on Apple Silicon with QEMU and HVF, Linux USB/IP on macOS and hardware passthrough."
 permalink: /en/sanallastirma/
 nav_order: 7
 lang: en

@@ -1,5 +1,6 @@
 ---
 title: Guides
+scope: "Source-checked guides to C++, Docker, Linux, Emacs, Vim and virtualisation, plus an archive of older Linux and OpenCV notes."
 permalink: /en/
 nav_order: 1
 lang: en

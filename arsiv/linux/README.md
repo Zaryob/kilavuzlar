@@ -2,6 +2,7 @@
 translation_key: guide-arsiv-linux-README
 lang: tr
 title: "Linux arşivi"
+scope: "Linux arşivi: VNC, LAMP ve LEMP sunucuları, paket yönetimi ve çekirdek gibi kurulum ortamı yeniden doğrulanması gereken notlar."
 permalink: /arsiv/linux/
 ---
 

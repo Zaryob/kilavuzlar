@@ -1,5 +1,6 @@
 ---
 title: Image-processing archive
+scope: "Image-processing archive: historical, version-specific notes on building OpenCV from source, installing Caffe and creating Caffe models."
 permalink: /en/arsiv/goruntu-isleme/
 lang: en
 translation_key: guide-arsiv-goruntu-isleme-README

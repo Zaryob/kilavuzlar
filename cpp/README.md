@@ -2,6 +2,7 @@
 translation_key: guide-cpp-README
 lang: tr
 title: "C++"
+scope: "C++ kılavuzları: taşınabilir CMake projeleri, vcpkg ile bağımlılık yönetimi, GCC'den Clang'e geçiş ve Tracy ile profilleme."
 permalink: /cpp/
 nav_order: 5
 redirect_from:

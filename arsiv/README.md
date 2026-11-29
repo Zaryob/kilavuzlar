@@ -2,6 +2,7 @@
 translation_key: guide-arsiv-README
 lang: tr
 title: "Arşiv"
+scope: "Eski sürümlere bağlı ya da ortamı doğrulanmamış 12 Linux, OpenCV ve Caffe notu; her sayfada arşiv gerekçesi ve kullanım koşulları var."
 permalink: /arsiv/
 nav_order: 4
 redirect_from:

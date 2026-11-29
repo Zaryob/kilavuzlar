@@ -2,6 +2,7 @@
 translation_key: guide-about
 lang: tr
 title: Hakkında
+scope: "Kılavuzlar sitesinin amacı, içerik düzeni, arşiv politikası, Jekyll altyapısı ve CC BY-SA 4.0 lisansı hakkında bilgiler."
 permalink: /about/
 nav_order: 5
 ---

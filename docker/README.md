@@ -2,6 +2,7 @@
 translation_key: guide-docker-README
 lang: tr
 title: "Docker"
+scope: "Docker kılavuzları: Buildx ile çok mimarili imajlar, scratch ile statik C++, GUI uygulamaları, multi-stage C++ derlemesi ve USB aygıt erişimi."
 permalink: /docker/
 nav_order: 2
 redirect_from:

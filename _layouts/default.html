@@ -14,6 +14,7 @@
     <title>{{ guides_page_title | escape }}</title>
     <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
     {% capture guides_description %}{% if page.lang == 'en' %}{{ page.scope | default: 'Software development and system administration guides by Süleyman Poyraz.' }}{% else %}{{ page.scope | default: site.description }}{% endif %}{% endcapture %}
+    {% assign language_home = '/' %}{% if page.lang == 'en' %}{% assign language_home = '/en/' %}{% endif %}
     {% assign guides_card = '/assets/social-card-tr.png' %}{% if page.lang == 'en' %}{% assign guides_card = '/assets/social-card-en.png' %}{% endif %}
     <meta name="description" content="{{ guides_description | escape }}">
     <meta property="og:type" content="{% if page.reviewed %}article{% else %}website{% endif %}">
@@ -28,7 +29,22 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{{ guides_card | absolute_url }}">
     {% if page.reviewed %}<meta property="article:modified_time" content="{{ page.reviewed | date_to_xmlschema }}">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":{{ page.title | jsonify }},"description":{{ guides_description | strip | jsonify }},"inLanguage":{{ page.lang | default: 'tr' | jsonify }},"dateModified":{{ page.reviewed | date: '%Y-%m-%d' | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"author":{"@type":"Person","name":{{ site.author | jsonify }},"url":"https://zaryob.github.io/"},"license":"https://creativecommons.org/licenses/by-sa/4.0/"}</script>{% endif %}
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":{{ page.title | jsonify }},"description":{{ guides_description | strip | jsonify }},"inLanguage":{{ page.lang | default: 'tr' | jsonify }},"dateModified":{{ page.reviewed | date: '%Y-%m-%d' | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"author":{"@type":"Person","name":{{ site.author | jsonify }},"url":"https://zaryob.github.io/"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","isPartOf":{"@type":"WebSite","name":{{ guides_title | jsonify }},"url":{{ language_home | absolute_url | jsonify }}}}</script>{% endif %}
+    {%- comment %} Landing and section pages: a WebSite or collection record, and a breadcrumb trail for every page below the landing page. {% endcomment %}
+    {%- unless page.reviewed or page.translation_key == 'guide-404' %}
+    {%- if page.translation_key == 'guide-README' %}
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ guides_title | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"description":{{ guides_description | strip | jsonify }},"inLanguage":{{ page.lang | default: 'tr' | jsonify }},"author":{"@type":"Person","name":{{ site.author | jsonify }},"url":"https://zaryob.github.io/"}}</script>
+    {%- else %}
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"{% if page.translation_key == 'guide-about' %}AboutPage{% else %}CollectionPage{% endif %}","name":{{ page.title | jsonify }},"description":{{ guides_description | strip | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"inLanguage":{{ page.lang | default: 'tr' | jsonify }},"isPartOf":{"@type":"WebSite","name":{{ guides_title | jsonify }},"url":{{ language_home | absolute_url | jsonify }}}}</script>
+    {%- endif %}
+    {%- endunless %}
+    {%- if page.translation_key != 'guide-README' and page.translation_key != 'guide-404' %}
+    {%- assign crumb_parts = page.url | remove_first: language_home | split: '/' %}
+    {%- assign crumb_section = nil %}
+    {%- if crumb_parts.size > 1 %}{% assign crumb_section_url = language_home | append: crumb_parts[0] | append: '/' %}{% assign crumb_section = site.pages | where: 'url', crumb_section_url | first %}{% endif %}
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{ guides_title | jsonify }},"item":{{ language_home | absolute_url | jsonify }}}{% if crumb_section and crumb_section.url != page.url %},{"@type":"ListItem","position":2,"name":{{ crumb_section.title | jsonify }},"item":{{ crumb_section.url | absolute_url | jsonify }}},{"@type":"ListItem","position":3{% else %},{"@type":"ListItem","position":2{% endif %},"name":{{ page.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}]}</script>
+    {%- endif %}
+    {%- if page.translation_key == 'guide-404' %}<meta name="robots" content="noindex, follow">{% endif %}
     <meta data-pagefind-meta="title[content]" content="{{ page.title | escape }}">
     <meta data-pagefind-meta="type[content]" content="{% if page.status == 'arsiv' %}kılavuzlar/arşiv/{% else %}kılavuzlar/{% endif %}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">

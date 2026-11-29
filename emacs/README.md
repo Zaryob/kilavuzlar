@@ -2,6 +2,7 @@
 translation_key: guide-emacs-README
 lang: tr
 title: "Emacs"
+scope: "Emacs kılavuzları: Eglot, project.el, compile ve dape ile LSP destekli modern C++ geliştirme ve LLDB ile hata ayıklama."
 permalink: /emacs/
 nav_order: 6
 redirect_from:

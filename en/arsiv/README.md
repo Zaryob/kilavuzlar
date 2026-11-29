@@ -1,5 +1,6 @@
 ---
 title: Archive
+scope: "Twelve historical Linux, OpenCV and Caffe notes tied to old versions or unverified setups, each with its archive reason and reuse conditions."
 permalink: /en/arsiv/
 nav_order: 4
 lang: en

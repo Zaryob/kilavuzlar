@@ -2,6 +2,7 @@
 translation_key: guide-sanallastirma-README
 lang: tr
 title: "Sanallaştırma"
+scope: "Sanallaştırma kılavuzları: Apple Silicon Mac'te QEMU ve HVF ile ARM64 Linux, macOS'ta USB/IP ve donanım geçişi."
 permalink: /sanallastirma/
 nav_order: 7
 redirect_from:

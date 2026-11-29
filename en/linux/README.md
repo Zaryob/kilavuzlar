@@ -1,5 +1,6 @@
 ---
 title: Linux
+scope: "Linux guides: growing LVM volumes, finding CPU bottlenecks with perf, OpenClaw on Jetson Orin Nano and Ubuntu kernel configurations."
 permalink: /en/linux/
 nav_order: 4
 lang: en

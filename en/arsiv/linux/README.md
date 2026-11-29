@@ -1,5 +1,6 @@
 ---
 title: Linux archive
+scope: "Linux archive: VNC, LAMP and LEMP servers, package management and kernel notes whose setups need revalidation."
 permalink: /en/arsiv/linux/
 lang: en
 translation_key: guide-arsiv-linux-README
