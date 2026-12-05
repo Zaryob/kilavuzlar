@@ -12,6 +12,6 @@ permalink: /search.json
     {% assign body_snippet = item.content | strip_html | normalize_whitespace | truncate: 250 %}
     {% assign desc = desc | append: ' · ' | append: body_snippet %}
   {% endif %}
-  {"lang": {{ item.lang | default: 'tr' | jsonify }}, "title": {{ item.title | jsonify }}, "url": {{ item.url | relative_url | jsonify }}, "type": {% if item.status == 'arsiv' %}"kılavuzlar/arşiv/"{% else %}"kılavuzlar/"{% endif %}, "description": {{ desc | jsonify }}}{% unless forloop.last %},{% endunless %}
+  {"lang": {{ item.lang | default: 'tr' | jsonify }}, "translation_key": {{ item.translation_key | default: '' | jsonify }}, "title": {{ item.title | jsonify }}, "url": {{ item.url | relative_url | jsonify }}, "type": {% if item.status == 'arsiv' %}"kılavuzlar/arşiv/"{% else %}"kılavuzlar/"{% endif %}, "description": {{ desc | jsonify }}}{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ]
