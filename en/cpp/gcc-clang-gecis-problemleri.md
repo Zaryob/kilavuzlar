@@ -13,6 +13,8 @@ translated: '2026-11-09'
 
 # Problems when migrating from GCC to Clang
 
+{% include learning-route.html anchor="abi" next="rehberler/abi.html" title="Function ABIs and binary compatibility" %}
+
 Moving a large C++ codebase from GCC to LLVM/Clang promises faster builds, advanced static analysis (`clang-tidy`), a modern linker (`lld`) and improved debugging information. In practice, however, code that builds without GCC warnings is not guaranteed to build with Clang.
 
 Both compilers implement two-phase template lookup; this is not a general “GCC accepts, Clang rejects” distinction. Differences in linkers, standard libraries (`libstdc++` vs `libc++`) and ABI compatibility also introduce important pitfalls.

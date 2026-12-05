@@ -10,6 +10,8 @@ scope: Apple Silicon macOS (ilk test Sonoma 14.5) üzerinde QEMU, Hypervisor.fra
 
 # Apple Silicon Mac üzerinde ARM64 Linux sanallaştırmak
 
+{% include learning-route.html anchor="runtime" next="rehberler/performans-analizine-giris.html" title="Performans analizine giriş" %}
+
 Apple Silicon (M serisi) işlemcili Mac bilgisayarlar, ARM64 (AArch64) mimarisine
 dayanır. Bu mimari, x86 emülasyonunun yarattığı ağır performans kaybı olmadan, ARM64
 Linux işletim sistemlerinin yerel donanım hızında çalıştırılmasına olanak tanır.

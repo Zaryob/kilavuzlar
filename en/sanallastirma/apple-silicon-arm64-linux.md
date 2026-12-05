@@ -13,6 +13,8 @@ translated: '2026-11-03'
 
 # Virtualising ARM64 Linux on an Apple Silicon Mac
 
+{% include learning-route.html anchor="runtime" next="rehberler/performans-analizine-giris.html" title="Introduction to performance analysis" %}
+
 Apple Silicon (M-series) Macs use ARM64 (AArch64). This allows ARM64 Linux guests to run with hardware virtualisation, avoiding the substantial overhead of x86 emulation.
 
 This guide creates a headless ARM64 Ubuntu VM using open source **QEMU**, Apple’s **`Hypervisor.framework` (HVF)**, SSH access and automatic Cloud-Init configuration.

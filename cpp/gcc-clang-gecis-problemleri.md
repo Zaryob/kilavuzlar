@@ -10,6 +10,8 @@ scope: C++17/C++20/C++23 projelerinin GCC'den LLVM/Clang derleyicisine taşınma
 
 # GCC'den Clang'e geçerken karşılaşılan problemler
 
+{% include learning-route.html anchor="abi" next="rehberler/abi.html" title="İşlev ABI’leri ve ikili uyumluluk" %}
+
 Yıllarca GCC ile derlenmiş büyük bir C++ kod tabanını LLVM/Clang'e taşımak; daha hızlı
 derleme süreleri, gelişmiş statik analiz (`clang-tidy`), modern bağlayıcı (`lld`) ve üstün
 hata ayıklama sembolleri vaat eder. Ancak pratikte "GCC ile uyarısız derlenen kod Clang ile

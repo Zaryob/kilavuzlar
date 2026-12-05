@@ -1,0 +1,6 @@
+{% assign suite = site.suite_url | default: 'https://zaryob.github.io' %}
+{% if page.lang == 'tr' %}
+<nav aria-label="Öğrenme rotası"><a href="{{ suite }}/ogrenme-rotalari/#{{ include.anchor }}">Rotaya dön</a> · <a href="{{ suite }}/execmap/tr/{{ include.next }}">Sonraki adım: {{ include.title | escape }}</a></nav>
+{% else %}
+<nav aria-label="Learning route"><a href="{{ suite }}/en/learning-routes/#{{ include.anchor }}">Back to route</a> · <a href="{{ suite }}/execmap/{{ include.next }}">Next step: {{ include.title | escape }}</a></nav>
+{% endif %}
