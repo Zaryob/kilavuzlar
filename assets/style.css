@@ -49,10 +49,8 @@ details[open] > summary > .tree-chevron { transform: rotate(0); }
 .guide-content th { background: var(--surface); text-align: left; font-weight: 500; }
 .guide-content .notice { padding: 12px 16px; border-left: 2px solid var(--accent); background: var(--surface); font-size: var(--text-sm); margin: 20px 0; }
 .guide-content .notice p { margin: 8px 0 0; }
-/* Archive warning: its own warning tone (the shared --warning equals --accent), a thicker border and a ⚠ prefix. */
-:root { --archive-warning: #9a3412; }
-:root[data-theme="dark"] { --archive-warning: #f0905c; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme]) { --archive-warning: #f0905c; } }
+/* Archive warning: the shared warning tone, a thicker border and a ⚠ prefix. */
+:root { --archive-warning: var(--warning); }
 .guide-content .notice.archive { border-left: 4px solid var(--archive-warning); background: var(--warning-surface); }
 .guide-content .notice.archive > strong { color: var(--archive-warning); }
 .guide-content .notice.archive .notice-icon { font-weight: 400; }
