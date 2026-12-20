@@ -6,6 +6,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
     {% include console-analytics.html %}
+    <meta name="theme-color" content="#f6f7f8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0e10" media="(prefers-color-scheme: dark)">
     <script src="{{ '/assets/console/language.js' | relative_url }}"></script>
     <script src="{{ '/assets/console/i18n.js' | relative_url }}"></script>
     <script src="{{ '/assets/console/theme.js' | relative_url }}"></script>
@@ -129,7 +131,7 @@
         </div>
         {%- endcapture %}
         <div class="guide-article-layout">
-          <article lang="{{ page.lang | default: 'tr' }}"{% if page.title and page.path != '404.html' %} data-pagefind-body{% endif %}{% if page.translation_key == 'guide-README' %} data-guides-index{% endif %}>
+          <article lang="{{ page.lang | default: 'tr' }}"{% if page.title and page.path != '404.html' %} data-pagefind-body{% endif %}{% if page.translation_key == 'guide-README' %} data-guides-index{% elsif page.translation_key contains '-README' %} data-guides-section{% endif %}>
             {%- if content contains '</h1>' %}
               {%- assign after_title = '</h1>' | append: provenance %}
               {{ content | replace_first: '</h1>', after_title }}
