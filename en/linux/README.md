@@ -11,6 +11,9 @@ translated: '2026-11-03'
 
 # Linux
 
+Start here if you are growing a disk, hunting a CPU bottleneck with perf, choosing a kernel or setting up a Jetson board.
+{: .guide-when}
+
 System administration, kernel tools and performance-profiling guides.
 
 1. [Expanding an LVM volume without losing data](lvm-bolumunu-buyutmek.md): online expansion with lsblk, pvresize, lvextend and resize2fs.

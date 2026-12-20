@@ -11,6 +11,9 @@ translated: '2026-11-03'
 
 # Docker
 
+Start here if you are building in a container or dealing with GUI apps or USB devices.
+{: .guide-when}
+
 Build, hardware-integration and image-preparation notes for Linux containers.
 
 1. [Multi-architecture images](coklu-mimari-imajlar.md): AMD64 and ARM64 builds with Buildx.

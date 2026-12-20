@@ -11,6 +11,9 @@ redirect_from:
 
 # Linux
 
+Disk büyütme, perf ile CPU darboğazı, çekirdek seçimi ya da Jetson kurulumuyla uğraşıyorsan buradan başla.
+{: .guide-when}
+
 Sistem yönetimi, çekirdek araçları ve performans profilleme kılavuzları.
 
 1. [LVM bölümünü veri kaybetmeden büyütmek](lvm-bolumunu-buyutmek.md): lsblk, pvresize, lvextend ve resize2fs ile çevrimiçi disk genişletme.

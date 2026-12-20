@@ -11,4 +11,7 @@ translated: '2026-11-03'
 
 # Vim
 
+Start here if you are looking for the basic editing keys in a plugin-free Vim.
+{: .guide-when}
+
 [Vim key combinations](vim-tus-kombinasyonlari.md) is a compact reference for basic editing in a plugin-free installation.

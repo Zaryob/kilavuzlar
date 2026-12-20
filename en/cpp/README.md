@@ -11,6 +11,9 @@ translated: '2026-11-03'
 
 # C++
 
+Start here if you are setting up a CMake project, managing dependencies with vcpkg, moving from GCC to Clang or profiling with Tracy.
+{: .guide-when}
+
 Guides to modern C++ build systems, package managers, compiler compatibility and performance analysis.
 
 1. [A portable CMake project](tasinabilir-cmake-projesi.md): target-based design, CMakePresets, toolchains and build types.

@@ -11,6 +11,9 @@ redirect_from:
 
 # Docker
 
+Konteynerde derleme, GUI ya da USB aygıtıyla uğraşıyorsan buradan başla.
+{: .guide-when}
+
 Linux konteynerleri için derleme, donanım entegrasyonu ve imaj hazırlama notları.
 
 1. [Çok mimarili imaj oluşturma](coklu-mimari-imajlar.md): Buildx ile AMD64 ve ARM64 için derleme.

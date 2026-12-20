@@ -157,3 +157,6 @@ details[open] > summary > .tree-chevron { transform: rotate(0); }
   .guide-toc li > a,
   :is(.guide-related, .guide-breadcrumb, .console-hero__screen) > a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Section indexes open with one "start here if…" line drawn from their own guides. */
+.guide-content article .guide-when { color: var(--ink); font-weight: 500; }

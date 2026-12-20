@@ -11,6 +11,9 @@ redirect_from:
 
 # Sanallaştırma
 
+Apple Silicon Mac'te ARM64 Linux çalıştırıyor ya da macOS'tan bir Linux sanal makinesine USB aygıtı geçirmeye çalışıyorsan buradan başla.
+{: .guide-when}
+
 QEMU, hipervizör mimarileri, macOS üzerinde Linux sanallaştırma ve donanım geçiş kılavuzları.
 
 1. [Apple Silicon Mac üzerinde ARM64 Linux sanallaştırmak](apple-silicon-arm64-linux.md): QEMU, HVF hızlandırma, guest imajı ve 16KB/4KB mimari farkları.

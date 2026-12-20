@@ -11,6 +11,9 @@ translated: '2026-11-03'
 
 # Virtualisation
 
+Start here if you are running ARM64 Linux on an Apple Silicon Mac or passing a USB device from macOS into a Linux virtual machine.
+{: .guide-when}
+
 QEMU, hypervisor architecture, Linux virtualisation on macOS and hardware passthrough.
 
 1. [ARM64 Linux on Apple Silicon](apple-silicon-arm64-linux.md): QEMU, HVF acceleration, guest images and 16 KB / 4 KB page-size differences.

@@ -11,6 +11,9 @@ redirect_from:
 
 # C++
 
+CMake projesi kuruyor, bağımlılıkları vcpkg ile yönetiyor, GCC'den Clang'e geçiyor ya da Tracy ile profil çıkarıyorsan buradan başla.
+{: .guide-when}
+
 Modern C++ derleme sistemleri, paket yöneticileri, derleyici uyumluluğu ve performans analizi kılavuzları.
 
 1. [CMake ile taşınabilir C++ projesi oluşturmak](tasinabilir-cmake-projesi.md): Target tabanlı tasarım, CMakePresets, toolchain ve build türleri.

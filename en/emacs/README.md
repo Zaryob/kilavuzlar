@@ -11,6 +11,9 @@ translated: '2026-11-03'
 
 # Emacs
 
+Start here if you want to build a C++ project and debug it with LLDB from inside Emacs.
+{: .guide-when}
+
 Modern development tools, LSP integration and debugging in Emacs.
 
 1. [Using CMake and LLDB in Emacs](cmake-ve-lldb.md): C++ development and debugging with Eglot, project.el, compile and dape.

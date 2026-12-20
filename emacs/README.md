@@ -11,6 +11,9 @@ redirect_from:
 
 # Emacs
 
+Bir C++ projesini Emacs içinden derleyip LLDB ile hata ayıklamak istiyorsan buradan başla.
+{: .guide-when}
+
 Emacs editöründe modern yazılım geliştirme araçları, LSP ve hata ayıklama kılavuzları.
 
 1. [Emacs ile CMake ve LLDB kullanmak](cmake-ve-lldb.md): Eglot, project.el, compile ve dape ile modern C++ geliştirme ve hata ayıklama.

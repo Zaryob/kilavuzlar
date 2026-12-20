@@ -11,5 +11,8 @@ redirect_from:
 
 # Vim
 
+Eklentisiz bir Vim'de temel düzenleme tuşlarını arıyorsan buradan başla.
+{: .guide-when}
+
 [Vim tuş kombinasyonları](vim-tus-kombinasyonlari.md), eklentisiz bir kurulumdaki
 temel düzenleme işlemleri için kısa bir başvuru belgesidir.
